@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:10:37.015Z",
+  "generated_at": "2026-12-27T11:53:11.931Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -328,6 +328,19 @@
       "last_pushed_at": "2026-12-27T11:10:33.810Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:1111": {
+      "kind": "problem",
+      "id": "1111",
+      "title": "Top-3 Salaries Per Department",
+      "difficulty": "medium",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1111",
+      "path": "problems/1111-top-3-salaries-per-department",
+      "first_solved_at": "2026-12-27T11:53:10.988Z",
+      "last_pushed_at": "2026-12-27T11:53:10.988Z",
+      "language": "sql",
+      "lines": 5
     }
   }
 }
