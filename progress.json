@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:01:39.080Z",
+  "generated_at": "2027-01-01T16:52:59.459Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -367,6 +367,19 @@
       "last_pushed_at": "2026-12-30T17:01:37.334Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:1269": {
+      "kind": "problem",
+      "id": "1269",
+      "title": "Tensor Puzzle: Sum a Vector with a Dot Product",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1269",
+      "path": "problems/1269-tensor-puzzle-sum-a-vector-with-a-dot-product",
+      "first_solved_at": "2027-01-01T16:52:54.700Z",
+      "last_pushed_at": "2027-01-01T16:52:54.700Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
